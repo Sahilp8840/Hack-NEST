@@ -1,0 +1,5 @@
+{
+  "name": "HackNest: Coding Practice Platform",
+  "description": "A LeetCode-style coding practice platform designed for college students to hone their programming skills. Features a modern UI, problem sets, and an interactive IDE.",
+  "requestFramePermissions": []
+}
